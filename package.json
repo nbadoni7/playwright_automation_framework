@@ -1,0 +1,36 @@
+{
+  "name": "projects",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:dev:sanity": "TEST_ENV=dev playwright test --grep @sanity",
+    "test:uat:sanity": "TEST_ENV=uat playwright test --grep @sanity",
+    "test:dev:regression": "TEST_ENV=dev playwright test --grep @regression",
+    "test:uat:regression": "TEST_ENV=uat playwright test --grep @regression",
+    "report:html": "playwright show-report",
+    "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "debug": "^4.4.1",
+    "express": "^5.1.0",
+    "http-errors": "^2.0.0",
+    "morgan": "^1.10.0",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "allure-commandline": "^2.29.0",
+    "allure-playwright": "^3.4.5",
+    "mocha": "^11.5.0",
+    "mocha-junit-reporter": "^2.2.1",
+    "mocha-multi-reporters": "^1.5.1",
+    "playwright": "^1.57.0",
+    "supertest": "^6.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
